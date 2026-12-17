@@ -1,0 +1,40 @@
+{
+  "name": "agent-session-gui",
+  "version": "0.1.0",
+  "description": "Browse, search and resume Claude Code and Codex CLI sessions from any browser, including over SSH. Zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "agent-session-gui": "dist/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "claude-code",
+    "codex-cli",
+    "sessions",
+    "transcripts",
+    "gui",
+    "resume"
+  ]
+}
